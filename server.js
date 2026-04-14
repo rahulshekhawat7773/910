@@ -5,7 +5,7 @@ require('dotenv').config();
 const routes = require('./router/routes');
 
 const DNS = require('dns');
-DNS.setServers(['1.1.1.1', '0.0.0.0']);
+DNS.setServers(['1.1.1.1', '8.8.8.8']);
 
 const app = express();
 app.use(cors());
